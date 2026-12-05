@@ -1,0 +1,14 @@
+﻿date,real_date,company,event_type,description,impact_score
+2026-09-08,2026-09-08,QuickBite,Partenariat,Partenariat avec une chaîne de supermarchés,7.1
+2026-09-27,2026-09-27,Platéo,Levée de fonds,Levée de fonds de 400 M$,8.5
+2026-10-05,2026-10-05,Delivio,Partenariat,Partenariat avec une chaîne de supermarchés,7.1
+2026-10-12,2026-10-12,Delivio,Guerre des prix,Livraison offerte pendant deux semaines,7.8
+2026-10-21,2026-10-21,Delivio,Mauvaise presse,Polémique sur les conditions de travail des livreurs,-4.9
+2026-10-26,2026-10-26,QuickBite,Mise à jour,Suivi de commande en temps réel,5.8
+2026-10-29,2026-10-29,Platéo,Lancement produit,Prévision du délai de livraison par l'IA,7.0
+2026-11-01,2026-11-01,Platéo,Mauvaise presse,Polémique sur les conditions de travail des livreurs,-5.8
+2026-11-02,2026-11-02,Urbeat,Guerre des prix,Livraison offerte pendant deux semaines,8.4
+2026-11-20,2026-11-20,Gourmio,Campagne marketing,Lancement d'une grande campagne publicitaire nationale,8.3
+2026-11-26,2026-11-26,Gourmio,Panne,Panne de l'application pendant plusieurs heures,-4.8
+2026-11-30,2026-11-30,QuickBite,Panne,Panne de l'application pendant plusieurs heures,-4.4
+2026-12-02,2026-12-02,Platéo,Expansion,Ouverture de 15 nouvelles villes,7.8
