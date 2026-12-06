@@ -2,6 +2,8 @@
 
 *Version française : [README.md](README.md)*
 
+**Live dashboard: [Tableau Public](https://public.tableau.com/views/Analyse_concurrentielle_FR/Analyseconcurrentielle)**
+
 **Business question**: where does QuickBite, a meal delivery service, stand against its four competitors, and what explains the gaps?
 
 The Tableau dashboard is driven by parameters:

@@ -2,6 +2,8 @@
 
 *English version: [README2.md](README2.md)*
 
+**Dashboard en ligne : [Tableau Public](https://public.tableau.com/views/Analyse_concurrentielle_FR/Analyseconcurrentielle)**
+
 **Question** : où QuickBite, service de livraison de repas, se situe-t-il face à ses quatre concurrents, et qu'est-ce qui explique les écarts ?
 
 Le tableau de bord Tableau est piloté par paramètres :
