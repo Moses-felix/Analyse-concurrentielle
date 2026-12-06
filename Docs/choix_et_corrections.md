@@ -52,7 +52,7 @@ Correction : `Code/corriger_moyennes_periode.py` remplace la condition dans les 
 Vérification des libellés : les 5 groupes d'indicateurs et les 5 périodes du paramètre sont écrits à l'identique dans les 520 formules qui les testent. Aucune traduction divergente ne vide un graphique.
 
 ## 7. Documentation bilingue
-`Docs/construire_documentation.py` produit un PDF français et un PDF anglais. `README.md`, `Docs/data_dictionary.md`, `Docs/design_choices_and_fixes.md`, `Docs/publishing_guide.md` et `Portfolio/project_description_EN.md` sont les versions anglaises des documents.
+`Docs/construire_documentation.py` produit un PDF français et un PDF anglais. `README2.md`, `Docs/data_dictionary.md`, `Docs/design_choices_and_fixes.md`, `Docs/publishing_guide.md` et `Portfolio/project_description_EN.md` sont les versions anglaises des documents.
 
 ## Limite
 Toutes les données sont simulées : le tableau de bord montre une méthode d'analyse concurrentielle, pas une situation de marché réelle.

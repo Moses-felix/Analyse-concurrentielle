@@ -1,6 +1,6 @@
 # Dynamic competitor analysis — QuickBite (Tableau, French-language dashboard)
 
-*Version française : [LISEZMOI.md](LISEZMOI.md)*
+*Version française : [README.md](README.md)*
 
 **Business question**: where does QuickBite, a meal delivery service, stand against its four competitors, and what explains the gaps?
 
@@ -29,7 +29,7 @@ The dashboard itself is in French. The English PDF (`Docs/Documentation_Analyse_
 Analyse_concurrentielle_dashboard/
 ├── Analyse_concurrentielle_FR.twbx                      ← 1400 × 950: publish this one on Tableau Public
 ├── Analyse_concurrentielle_FR_presentation_1592x1080.twbx ← presentation mode (F7) on a Full HD screen
-├── LISEZMOI.md · README.md                              ← French and English readme
+├── README.md · README2.md                               ← French and English readme
 ├── Code/
 │   ├── Mise_a_jour_donnees_Concurrence.ipynb ← generation → checks → backup → Excel + CSV → summary
 │   ├── concurrence.py                        ← stable generator (8 tables) and 14 checks

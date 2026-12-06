@@ -52,7 +52,7 @@ Fix: `Code/corriger_moyennes_periode.py` replaces the condition in the 72 affect
 Label check: the 5 metric groups and 5 periods of the parameter are written identically in the 520 formulas that test them. No diverging translation leaves a chart empty.
 
 ## 7. Bilingual documentation
-`Docs/construire_documentation.py` produces a French PDF and an English PDF. `README.md`, `Docs/data_dictionary.md`, `Docs/design_choices_and_fixes.md`, `Docs/publishing_guide.md` and `Portfolio/project_description_EN.md` are the English versions of the documents.
+`Docs/construire_documentation.py` produces a French PDF and an English PDF. `README2.md`, `Docs/data_dictionary.md`, `Docs/design_choices_and_fixes.md`, `Docs/publishing_guide.md` and `Portfolio/project_description_EN.md` are the English versions of the documents.
 
 ## Limitation
 All data is simulated: the dashboard demonstrates a competitor analysis method, not a real market situation.

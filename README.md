@@ -1,6 +1,6 @@
 # Analyse concurrentielle dynamique — QuickBite (Tableau, en français)
 
-*English version: [README.md](README.md)*
+*English version: [README2.md](README2.md)*
 
 **Question** : où QuickBite, service de livraison de repas, se situe-t-il face à ses quatre concurrents, et qu'est-ce qui explique les écarts ?
 
@@ -27,7 +27,7 @@ Les données sont **simulées** et **cohérentes**. Elles sont mises à jour cha
 Analyse_concurrentielle_dashboard/
 ├── Analyse_concurrentielle_FR.twbx                      ← 1400 × 950 : à publier sur Tableau Public
 ├── Analyse_concurrentielle_FR_presentation_1592x1080.twbx ← mode présentation (F7) sur écran Full HD
-├── LISEZMOI.md · README.md                     ← ce fichier (FR) et sa version anglaise
+├── README.md · README2.md                      ← ce fichier (FR) et sa version anglaise
 ├── Code/
 │   ├── Mise_a_jour_donnees_Concurrence.ipynb ← génération → contrôles → sauvegarde → Excel + CSV → résumé
 │   ├── concurrence.py                        ← générateur stable (8 tables) et 14 contrôles
