@@ -14,7 +14,7 @@ The Tableau dashboard is driven by parameters:
 
 The data is **simulated** and **consistent**. A scheduled task updates it every day and copies it to OneDrive.
 
-The dashboard itself is in French. The English PDF (`Docs/Documentation_Analyse_concurrentielle_EN.pdf`) explains it and translates the labels.
+The dashboard itself is in French. The English PDF (`Docs/Analyse_concurrentielle_EN.pdf`) explains it and translates the labels.
 
 > Original design: **Stephanie N. Anyama** (*Dynamic Competitor Analysis Dashboard*, Tableau Public).
 > Adaptation, French translation, data and automation: **Moise Hounmenou**.
